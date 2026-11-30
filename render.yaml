@@ -1,0 +1,35 @@
+# Render Blueprint: Dashboard → New → Blueprint → izvēlies šo repozitoriju.
+# Datubāze un attēli atrodas Supabase (skat. README.md).
+services:
+  - type: web
+    name: macitava
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_KEY
+        generateValue: true
+      - key: APP_URL              # piem., https://macitava.onrender.com
+        sync: false
+      - key: DATABASE_URL         # Supabase → Connect → Session pooler
+        sync: false
+      - key: SUPABASE_URL         # https://<projekts>.supabase.co
+        sync: false
+      - key: SUPABASE_SERVICE_KEY # service_role atslēga (tikai serverī)
+        sync: false
+      - key: SUPABASE_BUCKET
+        value: avatars
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SEED_PASSWORD        # demo kontu parole (nav obligāti)
+        sync: false
+      - key: SEED_DEMO
+        value: "true"

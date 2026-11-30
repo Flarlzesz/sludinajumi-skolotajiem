@@ -1,0 +1,10 @@
+.git
+.env
+.claude
+node_modules
+_stitch
+bin/build-video/node_modules
+bin/build-video/frames
+storage/logs/*
+public/uploads/*
+PLANS.md

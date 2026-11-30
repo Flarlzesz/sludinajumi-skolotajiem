@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { @apply bg-cream text-ink font-sans antialiased; font-size: 15px; line-height: 1.6; }
+  h1, h2, h3, h4, .font-serif { font-family: Lora, Georgia, serif; }
+  ::selection { @apply bg-mustard/60; }
+  :focus-visible { outline: 2px solid #1E2A4A; outline-offset: 2px; }
+  [x-cloak], [hidden] { display: none !important; }
+  input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  }
+}
+
+@layer components {
+  /* Ikonas */
+  .icon { font-family: 'Material Symbols Outlined'; font-weight: 400; font-style: normal; font-size: 20px; line-height: 1;
+    display: inline-block; letter-spacing: normal; text-transform: none; white-space: nowrap; direction: ltr;
+    -webkit-font-smoothing: antialiased; font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; user-select: none; }
+  .icon-fill { font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+
+  /* Pogas */
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full font-medium text-sm px-5 h-11 transition-all duration-200 whitespace-nowrap select-none active:scale-[.97] disabled:opacity-50 disabled:pointer-events-none; }
+  .btn-sm { @apply h-9 px-4 text-[13px]; }
+  .btn-lg { @apply h-12 px-7 text-[15px]; }
+  .btn-primary { @apply bg-ink text-white hover:bg-ink-soft shadow-card; }
+  .btn-accent { @apply bg-coral text-white hover:bg-coral-dark shadow-[0_6px_18px_-6px_rgba(232,103,74,.6)]; }
+  .btn-ghost { @apply bg-transparent border border-sand text-ink hover:bg-white; }
+  .btn-soft { @apply bg-sand-100 text-ink hover:bg-sand-200; }
+  .btn-icon { @apply w-10 h-10 px-0 rounded-full; }
+
+  /* Kartītes */
+  .card { @apply bg-white border border-sand rounded-card shadow-card; }
+  .card-hover { @apply transition-all duration-300 hover:shadow-lift hover:-translate-y-0.5 hover:border-ink/10; }
+
+  /* Čipi un birkas */
+  .chip { @apply inline-flex items-center gap-1.5 h-9 px-4 whitespace-nowrap rounded-full border border-sand bg-white text-sm font-medium text-ink transition-colors hover:border-ink/30 cursor-pointer select-none; }
+  .chip-active { @apply bg-ink text-white border-ink hover:border-ink; }
+  .tag { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium whitespace-nowrap; }
+  .tag-sage { @apply bg-sage-soft text-sage-ink; }
+  .tag-mustard { @apply bg-mustard-soft text-mustard-ink; }
+  .tag-coral { @apply bg-coral-soft text-coral-ink; }
+  .tag-ink { @apply bg-ink-50 text-ink; }
+  .tag-sand { @apply bg-sand-100 text-body; }
+
+  /* Formas */
+  .label { @apply block text-sm font-medium text-ink mb-1.5; }
+  .input { @apply w-full h-12 rounded-xl border border-sand bg-white px-4 text-[15px] text-ink placeholder:text-muted transition focus:outline-none focus:border-ink focus:ring-4 focus:ring-ink/10; }
+  textarea.input { @apply h-auto py-3 leading-relaxed; }
+  select.input { @apply appearance-none pr-10 bg-no-repeat cursor-pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%236B7280' stroke-width='1.8'%3E%3Cpath d='m6 8 4 4 4-4'/%3E%3C/svg%3E");
+    background-position: right .85rem center; }
+  .input-error { @apply border-coral focus:border-coral focus:ring-coral/15; }
+  .field-error { @apply text-coral-dark text-xs mt-1.5; }
+  .check { @apply w-[18px] h-[18px] rounded-[5px] border-sand text-ink focus:ring-ink/20 cursor-pointer accent-ink; }
+
+  /* Teksts */
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[.14em] text-muted; }
+  .link { @apply text-ink underline decoration-sand underline-offset-4 hover:decoration-ink transition; }
+
+  /* Skeleton / ielāde */
+  .skeleton { @apply bg-sand-100 rounded-lg animate-pulse; }
+
+  /* Ritināšanas josla bez joslas */
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+
+  /* Parādīšanās ritinot */
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+  .reveal.is-visible { opacity: 1; transform: none; }
+
+  /* Divu rokturu slīdnis */
+  .range { @apply absolute inset-x-0 w-full h-1 appearance-none bg-transparent pointer-events-none; }
+  .range::-webkit-slider-thumb { @apply appearance-none w-5 h-5 rounded-full bg-white border-2 border-ink shadow-card cursor-pointer pointer-events-auto; }
+  .range::-moz-range-thumb { @apply w-5 h-5 rounded-full bg-white border-2 border-ink shadow-card cursor-pointer pointer-events-auto; }
+
+  /* Prose (Par mani u.c.) */
+  .prose-m p { @apply mb-4 last:mb-0 text-body leading-[1.75]; }
+}

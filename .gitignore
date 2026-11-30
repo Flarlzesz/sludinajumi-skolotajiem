@@ -1,0 +1,13 @@
+.env
+/node_modules/
+/vendor/
+/public/uploads/*
+!/public/uploads/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+.DS_Store
+/bin/build-video/frames/
+/bin/build-video/node_modules/
+.claude/
+skolotaju-sludinajumi/
+/PLANS.md

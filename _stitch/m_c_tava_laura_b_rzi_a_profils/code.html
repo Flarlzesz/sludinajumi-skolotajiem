@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+
+<html lang="lv"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>Mācītava — Privātskolotāju platforma</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-container-high":"#ebe8e3","on-background":"#1c1c19","tertiary-fixed-dim":"#ffb4a3","secondary":"#39684d","background":"#fcf9f4","primary":"#081534","surface-dim":"#dcdad5","on-secondary-container":"#3e6c51","surface-container-low":"#f6f3ee","on-primary":"#ffffff","on-secondary":"#ffffff","surface-variant":"#e5e2dd","on-surface":"#1c1c19","primary-container":"#1e2a4a","tertiary":"#350400","surface-bright":"#fcf9f4","surface-container-highest":"#e5e2dd","secondary-container":"#b9ebca","on-tertiary":"#ffffff","outline":"#76777f","on-primary-fixed-variant":"#3a4667","error":"#ba1a1a","on-secondary-fixed":"#002111","on-error":"#ffffff","on-tertiary-fixed":"#3d0600","on-surface-variant":"#45464e","tertiary-container":"#5a0d00","surface-container-lowest":"#ffffff","outline-variant":"#c6c6cf","inverse-surface":"#31302d","on-secondary-fixed-variant":"#214f37","on-error-container":"#93000a","surface":"#fcf9f4","on-primary-fixed":"#0d1a39","inverse-primary":"#bac5ee","error-container":"#ffdad6","primary-fixed":"#dae2ff","tertiary-fixed":"#ffdad2","on-primary-container":"#8691b7","inverse-on-surface":"#f3f0eb","surface-tint":"#525d80","secondary-fixed":"#bbeecc","primary-fixed-dim":"#bac5ee","surface-container":"#f0ede9","on-tertiary-fixed-variant":"#87210a","secondary-fixed-dim":"#a0d2b1","on-tertiary-container":"#ed6b4d"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"gutter-mobile":"1rem","margin-mobile":"1.25rem","space-lg":"1.5rem","space-xl":"2.5rem","space-md":"1rem",margin:"2.5rem",gutter:"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem"},fontFamily:{"title-sm":["Inter"],"headline-xl":["Newsreader"],"label-sm":["Inter"],"body-sm":["Inter"],"headline-sm":["Newsreader"],"headline-lg":["Newsreader"],"headline-lg-mobile":["Newsreader"],"label-md":["Inter"],"body-md":["Inter"],"body-lg":["Inter"],"title-md":["Inter"],"headline-xl-mobile":["Newsreader"],"headline-md":["Newsreader"]},fontSize:{"title-sm":["16px",{lineHeight:"24px",fontWeight:"600"}],"headline-xl":["48px",{lineHeight:"56px",letterSpacing:"-0.02em",fontWeight:"600"}],"label-sm":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"500"}],"body-sm":["13px",{lineHeight:"20px",fontWeight:"400"}],"headline-sm":["20px",{lineHeight:"28px",fontWeight:"600"}],"headline-lg":["36px",{lineHeight:"44px",letterSpacing:"-0.015em",fontWeight:"600"}],"headline-lg-mobile":["26px",{lineHeight:"34px",fontWeight:"600"}],"label-md":["14px",{lineHeight:"20px",fontWeight:"500"}],"body-md":["15px",{lineHeight:"24px",fontWeight:"400"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}],"title-md":["18px",{lineHeight:"26px",fontWeight:"600"}],"headline-xl-mobile":["32px",{lineHeight:"40px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-md":["24px",{lineHeight:"32px",fontWeight:"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="sticky top-0 z-50 w-full bg-surface-container-lowest border-b border-surface-variant shadow-[0_2px_8px_-2px_rgba(30,42,74,0.05),0_1px_3px_0_rgba(30,42,74,0.03)]"><div class="max-w-7xl mx-auto px-margin h-20 flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-sm"><a class="flex items-center gap-space-sm focus:outline-none" data-path="meklet-skolotaju" href="#"><img alt="Mācītava Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrD5mcA6_D_aHFs7PFA8jYsSereVpnWrLqPMqZ2qedjnwiiNVkH5h6IogXvBWaBqkYhc4DBOQ55UhC_l9_kNyro9cbWrZuOpuJqXgnOL-Y6LxHorDHspbKKPfMME13q8L93cRg-tRuOhVRCxsgkRGeKDw1bGYb6oScUZzYAXeNHdFobDbLDXKYRLDPgDaJpXr1gpEemlFwNGAT2cvoOkD199Ok3hxU3X2XoOMfTvNmq2"/><span class="font-headline-sm text-headline-sm text-primary-container tracking-tight">Mācītava</span></a></div><nav class="hidden lg:flex items-center gap-space-lg h-full" data-active-classes="text-primary font-semibold border-b-2 border-primary"><a class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors py-space-sm" data-path="meklet-skolotaju" href="#">Meklēt skolotāju</a><a class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors py-space-sm" data-path="prieksmeti" href="#">Priekšmeti</a><a class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors py-space-sm" data-path="skolenu-pieprasijumi" href="#">Skolēnu pieprasījumi</a><a class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors py-space-sm" data-path="ka-tas-strada" href="#">Kā tas strādā</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex text-on-surface font-label-md text-label-md hover:text-primary transition-colors px-space-xs py-space-sm" data-path="ienakt" href="#">Ienākt</a><a class="inline-flex items-center justify-center bg-tertiary-container hover:bg-tertiary text-on-tertiary font-label-md text-label-md px-space-lg py-space-sm rounded-full shadow-[0_2px_8px_-2px_rgba(30,42,74,0.05)] transition-all" data-path="pievienot-sludinajumu" href="#">Pievienot sludinājumu</a><a class="inline-flex items-center justify-center rounded-full ring-2 ring-surface-variant hover:ring-primary-container transition-all" data-path="profils" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEySrN7pquy0Ul5FvjtIdFbuXh4mI9xxoLodF1o5owMAc8HkPjSMH-K8cJIHy_Nd4u0rWrvpm5G9BwFKNUPvIIIM57i0XsbuhXEXSVyx1wplo63lrqxokmtkVXplzb0E-5i8uxsy83RJzsXp1wYMVQ6XmgQf7mzCt6_VyMwvR2vYQYw2PZJHKJutI8RLnjhym7xhCgUrY4S_q03hd9CZyt-tcy_ogaEPIL2Oxp5dc"/></a></div></div></header><main class="w-full flex-1 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Breadcrumb & Notification Strip -->
+<section class="w-full bg-surface-container-low py-space-sm">
+<div class="max-w-7xl mx-auto px-margin flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs">
+<a class="hover:text-primary transition-colors" href="#">Sākums</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-primary transition-colors" href="#">Matemātika</a>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface font-semibold">Laura Bērziņa</span>
+</nav>
+<div class="hidden sm:flex items-center gap-space-sm text-label-sm font-label-sm text-secondary">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span>Brīva vieta šīs nedēļas ceturtdienā</span>
+</div>
+</div>
+</section>
+<!-- Profile Hero Section -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg lg:p-space-xl shadow-md">
+<div class="flex flex-col lg:flex-row gap-space-xl items-start">
+<!-- Profile Visual / Video Hook -->
+<div class="relative group cursor-pointer w-full sm:w-64 lg:w-72 flex-shrink-0">
+<div class="w-full h-80 sm:h-88 rounded-xl overflow-hidden shadow-sm relative bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close-up academic portrait of Laura Bērziņa, a 32-year-old female teacher with warm friendly smile, hair tied neatly, wearing glasses and an oat-colored knit sweater, natural daylight from a study hall window, modern bookshelf background with geometry models, soft muted colors, high editorial portrait photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCNXsbF4wEvUVLOFJV2JvpIUeuUX1OCTVq-grAWacLSzb_YzMEX1oxwr8F7Bhj4b7_Ymw_efXBB8hHfybVHGVfpPw5aK-GdTW7xkwCVD0_JqntaTmE8zojdmA67aUC_XpwmG59rlkeZ-QcNx9tHHDcqrK19O2kAVSnHS5d_Ijv8awT0eQ9nQ1CQQmamFiIajopdcKmZH8aeeRfdlZrwD5qPmJMcsyO91JycOITQtw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/20 to-transparent"></div>
+<!-- Video badge overlay -->
+<div class="absolute bottom-space-md left-space-md right-space-md bg-surface/90 backdrop-blur-md rounded-full px-space-md py-space-xs flex items-center justify-between text-primary shadow-md group-hover:bg-surface transition-all">
+<div class="flex items-center gap-space-xs">
+<span class="w-7 h-7 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</span>
+<span class="font-label-md text-label-md font-semibold">Iepazīšanās video</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">1:12</span>
+</div>
+</div>
+<div class="mt-space-sm flex items-center justify-center gap-space-xs text-secondary bg-secondary-container/40 rounded-full py-1 px-3">
+<span class="material-symbols-outlined text-sm font-semibold">verified</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">Pārbaudīta identitāte un izglītība</span>
+</div>
+</div>
+<!-- Tutor Details -->
+<div class="flex-1 flex flex-col justify-between w-full min-w-0">
+<div>
+<div class="flex flex-wrap items-center justify-between gap-space-md pb-space-sm">
+<div>
+<h1 class="font-headline-xl text-headline-xl text-primary tracking-tight font-serif">Laura Bērziņa</h1>
+<p class="font-headline-sm text-headline-sm text-on-surface-variant font-serif mt-1">
+                    Matemātikas un fizikas skolotāja ar 9 gadu pieredzi — sagatavoju CE
+                  </p>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md transition-colors shadow-sm" id="btn-share">
+<span class="material-symbols-outlined text-base">share</span>
+<span>Kopīgot</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md transition-colors shadow-sm" id="btn-save">
+<span class="material-symbols-outlined text-base">bookmark_border</span>
+<span>Saglabāt izlasē</span>
+</button>
+</div>
+</div>
+<!-- Metadata & Quick Badges Bar -->
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-space-sm mt-space-md pt-space-md bg-surface-container-low p-space-md rounded-lg">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Vērtējums</span>
+<div class="flex items-center gap-1 font-title-sm text-title-sm text-primary">
+<span class="material-symbols-outlined text-amber-500 text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold">4,9</span>
+<span class="text-on-surface-variant font-normal font-body-sm text-body-sm">(38 atsauksmes)</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Nodarbības</span>
+<div class="flex items-center gap-1 font-title-sm text-title-sm text-primary">
+<span class="material-symbols-outlined text-secondary text-lg">school</span>
+<span class="font-bold">320+ vadītas</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Reakcijas laiks</span>
+<div class="flex items-center gap-1 font-title-sm text-title-sm text-primary">
+<span class="material-symbols-outlined text-primary text-lg">bolt</span>
+<span class="font-bold">~1 stundas laikā</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Vieta</span>
+<div class="flex items-center gap-1 font-title-sm text-title-sm text-primary truncate">
+<span class="material-symbols-outlined text-on-surface-variant text-lg">location_on</span>
+<span class="font-bold truncate">Rīga, Centrs · Online</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Mācību valodas</span>
+<div class="flex items-center gap-1 font-title-sm text-title-sm text-primary">
+<span class="material-symbols-outlined text-on-surface-variant text-lg">translate</span>
+<span class="font-bold">LV · EN · RU</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Subject Chips & Target Audience -->
+<div class="mt-space-lg flex flex-wrap items-center gap-space-xs">
+<span class="bg-secondary-container/40 text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md font-semibold">
+                Matemātika (pamatskola &amp; vidusskola)
+              </span>
+<span class="bg-secondary-container/40 text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md font-semibold">
+                Fizika (10.–12. klase)
+              </span>
+<span class="bg-amber-100 text-amber-900 px-3 py-1 rounded-full font-label-md text-label-md font-semibold">
+                Eksāmenu sagatavošana (CE)
+              </span>
+<span class="bg-surface-container text-on-surface-variant px-3 py-1 rounded-full font-label-sm text-label-sm">
+                Olimpiāžu prasmju treniņš
+              </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content Mosaic: Tabs/Sections + Sticky Booking Sidebar -->
+<section class="w-full pb-space-xl">
+<div class="max-w-7xl mx-auto px-margin grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Content Flow with Tabs (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-xl">
+<!-- Sticky Sub-Navigation Bar for smooth page scanning -->
+<div class="sticky top-20 z-40 bg-surface/95 backdrop-blur-md py-space-xs">
+<nav class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-2">
+<a class="px-space-md py-space-xs rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap shadow-sm" href="#par-mani">Par mani</a>
+<a class="px-space-md py-space-xs rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md whitespace-nowrap transition-colors" href="#prieksmeti">Priekšmeti un cenas</a>
+<a class="px-space-md py-space-xs rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md whitespace-nowrap transition-colors" href="#pieejamiba">Pieejamība</a>
+<a class="px-space-md py-space-xs rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md whitespace-nowrap transition-colors" href="#izglitiba">Izglītība &amp; pieredze</a>
+<a class="px-space-md py-space-xs rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md whitespace-nowrap transition-colors" href="#atsauksmes">Atsauksmes (38)</a>
+</nav>
+</div>
+<!-- Section: Par mani -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg lg:p-space-xl shadow-sm space-y-space-md" id="par-mani">
+<h2 class="font-headline-md text-headline-md text-primary font-serif">Par mani</h2>
+<div class="space-y-space-sm font-body-md text-body-md text-on-surface leading-relaxed">
+<p>
+              Sveiki! Esmu Laura — pedagogs, kurš patiesi tic, ka matemātikā un fizikā nav "negudru skolēnu", ir tikai nepareizi izvēlētas analoģijas un nepamanītas zināšanu plaisas. Mans mērķis nav iekalt formulas, bet radīt klikšķi un drošības sajūtu, kad uzdevums vairs nešķiet biedējošs.
+            </p>
+<p>
+              Ikdienā strādāju ar 7.–12. klašu skolēniem, gan palīdzot uzlabot atzīmes ikdienas vielā, gan mērķtiecīgi trenējoties valsts centralizētajiem eksāmeniem (CE). Vidējais manu skolēnu CE rezultāts matemātikā 2024. gadā bija par 22% augstāks par valsts vidējo rādītāju.
+            </p>
+<p>
+              Nodarbībās uzturu mierīgu, atbalstošu gaisotni, kur jautājums "kāpēc?" vienmēr tiek novērtēts. Arī tad, ja fizika šķiet kā svešvaloda, mēs to pārvēršam praktiski saprotamās dzīves parādībās.
+            </p>
+</div>
+<!-- Process Highlights Card -->
+<div class="mt-space-lg bg-surface-container-low rounded-xl p-space-md lg:p-space-lg space-y-space-md">
+<h3 class="font-title-md text-title-md text-primary">Kā notiek mana nodarbība?</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-lg space-y-space-xs shadow-sm">
+<div class="w-10 h-10 rounded-full bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">route</span>
+</div>
+<h4 class="font-title-sm text-title-sm text-primary">Individuāls plāns</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pēc pirmajām 30 minūtēm precīzi diagnosticējam zināšanu robus un izstrādājam personīgu mērķu karti.</p>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-lg space-y-space-xs shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">draw</span>
+</div>
+<h4 class="font-title-sm text-title-sm text-primary">Interaktīva tāfele</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Strādājam Miro/Goodnotes tiešsaistē; visi pieraksti un atrisinājumi PDF formātā paliek skolēnam uzreiz pēc stundas.</p>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-lg space-y-space-xs shadow-sm">
+<div class="w-10 h-10 rounded-full bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">support_agent</span>
+</div>
+<h4 class="font-title-sm text-title-sm text-primary">Mājasdarbu atbalsts</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ja pirms kontroldarba rodas jautājums par mājasdarbu, skolēns var man nosūtīt bildi WhatsApp, un atbildu tajā pašā dienā.</p>
+</div>
+</div>
+</div>
+</article>
+<!-- Section: Priekšmeti un cenas -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg lg:p-space-xl shadow-sm space-y-space-md" id="prieksmeti">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary font-serif">Priekšmeti un cenas</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Skaidra un caurspīdīga samaksas sistēma bez slēptām komisijām</p>
+</div>
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm bg-secondary-container/40 text-on-secondary-container px-3 py-1 rounded-full font-semibold">
+<span class="material-symbols-outlined text-sm">redeem</span>
+              Pirmā iepazīšanās (30 min) — 0 €
+            </span>
+</div>
+<!-- Pricing Table Container -->
+<div class="overflow-x-auto rounded-lg bg-surface-container-low p-2">
+<table class="w-full text-left">
+<thead>
+<tr class="font-label-md text-label-md text-on-surface-variant">
+<th class="p-space-sm">Priekšmets</th>
+<th class="p-space-sm">Līmenis</th>
+<th class="p-space-sm text-center">45 min</th>
+<th class="p-space-sm text-center bg-surface-container rounded-t-lg font-bold text-primary">60 min</th>
+<th class="p-space-sm text-center">90 min</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface divide-y-0">
+<tr class="hover:bg-surface-container transition-colors rounded-lg">
+<td class="p-space-sm font-semibold text-primary">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+                      Matemātika
+                    </div>
+</td>
+<td class="p-space-sm text-on-surface-variant">7.–9. klase (Pamatskola)</td>
+<td class="p-space-sm text-center font-bold">15 €</td>
+<td class="p-space-sm text-center font-bold text-primary bg-surface-container">20 €</td>
+<td class="p-space-sm text-center font-bold">28 €</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors rounded-lg">
+<td class="p-space-sm font-semibold text-primary">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+                      Matemātika
+                    </div>
+</td>
+<td class="p-space-sm text-on-surface-variant">CE sagatavošana (12. kl.)</td>
+<td class="p-space-sm text-center font-bold">18 €</td>
+<td class="p-space-sm text-center font-bold text-primary bg-surface-container">24 €</td>
+<td class="p-space-sm text-center font-bold">34 €</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors rounded-lg">
+<td class="p-space-sm font-semibold text-primary">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-amber-600"></span>
+                      Fizika
+                    </div>
+</td>
+<td class="p-space-sm text-on-surface-variant">Vidusskola (10.–12. kl.)</td>
+<td class="p-space-sm text-center font-bold">16 €</td>
+<td class="p-space-sm text-center font-bold text-primary bg-surface-container">22 €</td>
+<td class="p-space-sm text-center font-bold">30 €</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Special Package Deal Pill -->
+<div class="flex items-center justify-between p-space-md rounded-xl bg-secondary-container/30 text-on-secondary-container">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-2xl text-secondary">savings</span>
+<div>
+<p class="font-title-sm text-title-sm font-semibold">Paku atlaide: 10 nodarbības –10%</p>
+<p class="font-body-sm text-body-sm opacity-90">Iegādājoties abonementu, tiek garantēts fiksēts laiks nedēļas grafikā.</p>
+</div>
+</div>
+<button class="px-space-md py-space-xs rounded-full bg-secondary text-on-secondary font-label-md text-label-md hover:opacity-90 transition-opacity">
+              Izvēlēties paku
+            </button>
+</div>
+</article>
+<!-- Section: Pieejamība (Nedēļas Kalendārs) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg lg:p-space-xl shadow-sm space-y-space-md" id="pieejamiba">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary font-serif">Pieejamība</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Nedēļas grafiks (Rīgas laiks UTC+2). Noklikšķiniet uz zaļajiem laukiem, lai rezervētu.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-3 h-3 rounded bg-secondary"></span>
+<span>Brīvs</span>
+</div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-3 h-3 rounded bg-surface-container-high"></span>
+<span>Aizņemts</span>
+</div>
+</div>
+</div>
+<!-- Interactive Timetable Grid -->
+<div class="overflow-x-auto rounded-xl bg-surface-container-low p-space-md">
+<div class="grid grid-cols-5 min-w-[580px] gap-space-sm text-center">
+<!-- Pirmdiena -->
+<div class="space-y-space-xs">
+<div class="bg-surface-container-lowest py-2 rounded font-title-sm text-title-sm text-primary">
+                  Pirmdiena<br/><span class="font-body-sm text-body-sm text-on-surface-variant">10. marts</span>
+</div>
+<div class="space-y-space-xs pt-2">
+<span class="block py-2 rounded text-body-sm font-medium bg-surface-container-high text-outline cursor-not-allowed">13:00 - 14:00</span>
+<button class="w-full py-2 rounded text-body-sm font-semibold bg-secondary text-on-secondary hover:brightness-110 shadow-sm transition-all">14:30 - 15:30</button>
+<button class="w-full py-2 rounded text-body-sm font-semibold bg-secondary text-on-secondary hover:brightness-110 shadow-sm transition-all">16:00 - 17:00</button>
+<span class="block py-2 rounded text-body-sm font-medium bg-surface-container-high text-outline cursor-not-allowed">17:30 - 18:30</span>
+</div>
+</div>
+<!-- Otrdiena -->
+<div class="space-y-space-xs">
+<div class="bg-surface-container-lowest py-2 rounded font-title-sm text-title-sm text-primary">
+                  Otrdiena<br/><span class="font-body-sm text-body-sm text-on-surface-variant">11. marts</span>
+</div>
+<div class="space-y-space-xs pt-2">
+<span class="block py-2 rounded text-body-sm font-medium bg-surface-container-high text-outline cursor-not-allowed">14:00 - 15:00</span>
+<span class="block py-2 rounded text-body-sm font-medium bg-surface-container-high text-outline cursor-not-allowed">15:30 - 16:30</span>
+<button class="w-full py-2 rounded text-body-sm font-semibold bg-secondary text-on-secondary hover:brightness-110 shadow-sm transition-all">17:00 - 18:00</button>
+<button class="w-full py-2 rounded text-body-sm font-semibold bg-secondary text-on-secondary hover:brightness-110 shadow-sm transition-all">18:30 - 19:30</button>
+</div>
+</div>
+<!-- Trešdiena -->
+<div class="space-y-space-xs">
+<div class="bg-surface-container-lowest py-2 rounded font-title-sm text-title-sm text-primary">
+                  Trešdiena<br/><span class="font-body-sm text-body-sm text-on-surface-variant">12. marts</span>
+</div>
+<div class="space-y-space-xs pt-2">
+<button class="w-full py-2 rounded text-body-sm font-semibold bg-secondary text-on-secondary hover:brightness-110 shadow-sm transition-all">13:30 - 14:30</button>
+<button class="w-full py-2 rounded text-body-sm font-semibold bg-secondary text-on-secondary hover:brightness-110 shadow-sm transition-all">15:00 - 16:00</button>
+<span class="block py-2 rounded text-body-sm font-medium bg-surface-container-high text-outline cursor-not-allowed">16:30 - 17:30</span>
+<span class="block py-2 rounded text-body-sm font-medium bg-surface-container-high text-outline cursor-not-allowed">18:00 - 19:00</span>
+</div>
+</div>
+<!-- Ceturtdiena -->
+<div class="space-y-space-xs">
+<div class="bg-surface-container-lowest py-2 rounded font-title-sm text-title-sm text-primary">
+                  Ceturtdiena<br/><span class="font-body-sm text-body-sm text-on-surface-variant">13. marts</span>
+</div>
+<div class="space-y-space-xs pt-2">
+<button class="w-full py-2 rounded text-body-sm font-semibold bg-secondary text-on-secondary hover:brightness-110 shadow-sm transition-all">14:00 - 15:00</button>
+<button class="w-full py-2 rounded text-body-sm font-semibold bg-secondary text-on-secondary hover:brightness-110 shadow-sm transition-all">15:30 - 16:30</button>
+<button class="w-full py-2 rounded text-body-sm font-semibold bg-secondary text-on-secondary hover:brightness-110 shadow-sm transition-all">17:00 - 18:00</button>
+<span class="block py-2 rounded text-body-sm font-medium bg-surface-container-high text-outline cursor-not-allowed">18:30 - 19:30</span>
+</div>
+</div>
+<!-- Piektdiena -->
+<div class="space-y-space-xs">
+<div class="bg-surface-container-lowest py-2 rounded font-title-sm text-title-sm text-primary">
+                  Piektdiena<br/><span class="font-body-sm text-body-sm text-on-surface-variant">14. marts</span>
+</div>
+<div class="space-y-space-xs pt-2">
+<button class="w-full py-2 rounded text-body-sm font-semibold bg-secondary text-on-secondary hover:brightness-110 shadow-sm transition-all">13:00 - 14:00</button>
+<span class="block py-2 rounded text-body-sm font-medium bg-surface-container-high text-outline cursor-not-allowed">14:30 - 15:30</span>
+<span class="block py-2 rounded text-body-sm font-medium bg-surface-container-high text-outline cursor-not-allowed">16:00 - 17:00</span>
+<button class="w-full py-2 rounded text-body-sm font-semibold bg-secondary text-on-secondary hover:brightness-110 shadow-sm transition-all">17:30 - 18:30</button>
+</div>
+</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+            * Ja nepieciešams laiks ārpus šī grafika (piem., sestdienas rītā), lūdzu, rakstiet privātu ziņu.
+          </p>
+</article>
+<!-- Section: Izglītība un pieredze -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg lg:p-space-xl shadow-sm space-y-space-md" id="izglitiba">
+<h2 class="font-headline-md text-headline-md text-primary font-serif">Izglītība un pieredze</h2>
+<!-- Timeline -->
+<div class="relative pl-6 space-y-space-lg before:content-[''] before:absolute before:left-2 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-variant">
+<!-- Item 1 -->
+<div class="relative space-y-1">
+<span class="absolute -left-[21px] top-1.5 w-3 h-3 rounded-full bg-primary ring-4 ring-surface-container-lowest"></span>
+<div class="flex items-center justify-between">
+<h3 class="font-title-sm text-title-sm text-primary">Matemātikas skolotāja</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">2018 — Pašlaik</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-medium">Rīgas Valsts 1. ģimnāzija</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Padziļināta matemātikas kursa pasniegšana 10.–12. klasēm, skolēnu sagatavošana pilsētas un valsts matemātikas olimpiādēm.</p>
+</div>
+<!-- Item 2 -->
+<div class="relative space-y-1">
+<span class="absolute -left-[21px] top-1.5 w-3 h-3 rounded-full bg-secondary ring-4 ring-surface-container-lowest"></span>
+<div class="flex items-center justify-between">
+<h3 class="font-title-sm text-title-sm text-primary">Maģistra grāds pedagoģijā (Mg. paed.)</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">2016 — 2018</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-medium">Latvijas Universitāte, Fizikas, matemātikas un optometrijas fakultāte</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Specializācija eksakto priekšmetu mācīšanas metodikā un digitālo rīku integrācijā.</p>
+</div>
+<!-- Item 3 -->
+<div class="relative space-y-1">
+<span class="absolute -left-[21px] top-1.5 w-3 h-3 rounded-full bg-outline-variant ring-4 ring-surface-container-lowest"></span>
+<div class="flex items-center justify-between">
+<h3 class="font-title-sm text-title-sm text-primary">Bakalaura grāds fizikā (B.sc.)</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">2012 — 2016</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-medium">Latvijas Universitāte</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Teorētiskā un lietišķā fizika, pedagoģijas pamati.</p>
+</div>
+</div>
+<!-- Verified Credentials & Certificates Gallery -->
+<div class="pt-space-md">
+<h4 class="font-title-sm text-title-sm text-primary mb-space-sm">Verificētie sertifikāti un diplomi (3)</h4>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-space-sm">
+<div class="group relative rounded-lg overflow-hidden bg-surface-container-low cursor-pointer shadow-sm hover:shadow-md transition-all">
+<div class="h-28 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Formal diploma certificate document with state seal and typography from University of Latvia for Master in Education, crisp document scan visual, neutral warm tone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxggAtiDToAeOVRON-6K7Cc0fezOFK4Os0dfIDA9qDOpQFpP7WXuhkTfSRVq41ESqmhKTH4BB_B4UTWGi1I77PBqLpjdpGxXjr0RcXTZ-5Z4fhxf93JjybqyrEoK8io9e4V0qDB6-hbcA9u5e64bvYW_BjMv-PEUPQrCUM-LagNP-PtyPQYT0e-Vx4fkRmuAnzWtmiC-a4LtAFQ5-pGX5aoYOTWmtYyExgN866dw0"/>
+</div>
+<div class="p-space-xs bg-surface-container-lowest">
+<p class="font-label-sm text-label-sm text-primary font-semibold truncate">LU Maģistra diploms</p>
+<p class="font-body-sm text-body-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">check_circle</span> Verificēts
+                  </p>
+</div>
+</div>
+<div class="group relative rounded-lg overflow-hidden bg-surface-container-low cursor-pointer shadow-sm hover:shadow-md transition-all">
+<div class="h-28 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Certificate of Excellence in advanced STEM secondary school exam preparation methods, framed paper layout with clean typographic seal, soft ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_ddNK5_GuaU8D7IDoVsHWrVWrAwhH5BZCNgP_eLfzp56IUx8vCP4io3hQ0sdo4oJDpvIb1VkgbWWiGskr32DaP0O1ctNnRSKzlTTtkCq1qFP_JwVVC_KOw0qH0Z2v2j_MAy2bJS4JhZ2ZqSWFuX0EMEL1lgrzaAICUgVR7EGQGWXyHF8S8w8H1y_Ywa4ciHkxcracXYRd8nC0C7BimS_tf2E2ks515gm7Uaym014"/>
+</div>
+<div class="p-space-xs bg-surface-container-lowest">
+<p class="font-label-sm text-label-sm text-primary font-semibold truncate">CE Eksaminatora sertifikāts</p>
+<p class="font-body-sm text-body-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">check_circle</span> Verificēts
+                  </p>
+</div>
+</div>
+<div class="group relative rounded-lg overflow-hidden bg-surface-container-low cursor-pointer shadow-sm hover:shadow-md transition-all">
+<div class="h-28 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Modern pedagogy credential document for interactive digital tutoring and online learning environments, minimalist clean border, soft natural palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi_j5usn9hC69n7OTdcqa3v85jhSj9YbQRRZIoQzY3PGqV4Kv4r4G8rtS8yUQvl7ODBbBWLp_9et-xY8CiwxUOGZCYynCrMfY4nBf4NikKzTShrEiED-casohWFHNODmK9JNQLvCsJ_tHxTvpfpXKF_eh3920RugkQZoC9doUAZEp64nKstH7n2g4pZ9t8S3b4yIZYWk6dn0CVGNqgAnNjcwaF2D_m0nQh9FApC7Q"/>
+</div>
+<div class="p-space-xs bg-surface-container-lowest">
+<p class="font-label-sm text-label-sm text-primary font-semibold truncate">Digitālās mācīšanas kurss</p>
+<p class="font-body-sm text-body-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">check_circle</span> Verificēts
+                  </p>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Section: Atsauksmes -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg lg:p-space-xl shadow-sm space-y-space-lg" id="atsauksmes">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary font-serif">Skolēnu un vecāku atsauksmes</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Visas atsauksmes iesnieguši skolēni pēc vismaz 3 nodarbībām</p>
+</div>
+<button class="inline-flex items-center gap-1 px-space-md py-space-xs rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-base">rate_review</span>
+              Rakstīt atsauksmi
+            </button>
+</div>
+<!-- Overall Breakdown Card -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md p-space-md bg-surface-container-low rounded-xl items-center">
+<!-- Left Score -->
+<div class="md:col-span-4 flex flex-col items-center justify-center text-center p-space-sm md:border-r md:border-surface-variant">
+<span class="font-headline-xl text-headline-xl text-primary font-serif font-bold">4,9</span>
+<div class="flex text-amber-500 my-1">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Balstīts uz 38 vērtējumiem</span>
+</div>
+<!-- Right Sub-ratings -->
+<div class="md:col-span-8 space-y-space-xs">
+<div class="space-y-1">
+<div class="flex justify-between font-label-md text-label-md text-on-surface">
+<span>Skaidrība un skaidrošanas prasmes</span>
+<span class="font-bold">5,0</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 100%;"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between font-label-md text-label-md text-on-surface">
+<span>Pacietība un attieksme</span>
+<span class="font-bold">5,0</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 100%;"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between font-label-md text-label-md text-on-surface">
+<span>Punktualitāte un uzticamība</span>
+<span class="font-bold">4,9</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 98%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Reviews Feed -->
+<div class="space-y-space-md">
+<!-- Review 1 -->
+<div class="bg-surface-container-low/60 rounded-xl p-space-md space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold">
+                    K
+                  </div>
+<div>
+<h4 class="font-title-sm text-title-sm text-primary font-semibold">Kristaps Eglītis</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant">12. klase · Sagatavošanās matemātikas CE</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">2 nedēļas atpakaļ</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+                Laura ir absolūti fantastiska! Pagājušā gada sākumā mans vērtējums matemātikā knapi vilka uz 5 ballēm un par CE pat domāt negribēju. Pēc 4 mēnešu regulārām nodarbībām eksāmenā ieguvu 84%! Viņa paskaidro tik loģiski un vienkārši, bez lieka stresa. Ļoti iesaku ikvienam, kurš grib tikt vaļā no bailēm pret matemātiku.
+              </p>
+<!-- Tutor Reply -->
+<div class="bg-surface-container-lowest rounded-lg p-space-sm ml-space-md space-y-1">
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-primary font-semibold">
+<span class="material-symbols-outlined text-base text-secondary">reply</span>
+<span>Lauras atbilde:</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Paldies, Kristap! Tavs ieguldītais darbs un neatlaidība bija galvenais iemesls šim panākumam. Lepojos ar tavu rezultātu!
+                </p>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-low/60 rounded-xl p-space-md space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold">
+                    M
+                  </div>
+<div>
+<h4 class="font-title-sm text-title-sm text-primary font-semibold">Māris (tētis skolniecei Annai)</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant">8. klase · Pamatskolas algebra un ģeometrija</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Pirms 1 mēneša</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+                Meklējām skolotāju, kas meitai palīdzētu atgūt pašapziņu pēc attālināto mācību radītajiem robiem. Laura atrada pieeju jau pirmajā tikšanās reizē. Anna tagad uz stundām iet ar prieku un atzīmes no 4 uzkāpušas līdz stabilam 8. Ļoti punktuāla un viegli sarunāt laikus.
+              </p>
+<!-- Tutor Reply -->
+<div class="bg-surface-container-lowest rounded-lg p-space-sm ml-space-md space-y-1">
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-primary font-semibold">
+<span class="material-symbols-outlined text-base text-secondary">reply</span>
+<span>Lauras atbilde:</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Liels paldies par uzticību, Māri! Annai ir brīnišķīga loģiskā domāšana, vajadzēja tikai nelielu grūdienu.
+                </p>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-low/60 rounded-xl p-space-md space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-amber-700 text-on-primary flex items-center justify-center font-bold">
+                    S
+                  </div>
+<div>
+<h4 class="font-title-sm text-title-sm text-primary font-semibold">Sandija Liepiņa</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant">11. klase · Fizikas mehānika un termodinamika</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm text-outline-variant">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Pirms 2 mēnešiem</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+                Fizikas nodarbības ir ļoti saturīgas. Digitālā tāfele ir liels pluss, jo uzreiz redzu zīmējumus un aprēķinus. Mazliet grūti reizēm atrast brīvus laikus vakaros, bet kvalitāte atsver visu.
+              </p>
+</div>
+</div>
+<div class="text-center pt-space-xs">
+<button class="px-space-lg py-space-xs rounded-full bg-surface-container text-primary font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+              Ielādēt vairāk atsauksmju (vēl 35)
+            </button>
+</div>
+</article>
+</div>
+<!-- Right Column: Sticky Booking Card (4 cols) -->
+<aside class="lg:col-span-4 sticky top-24 z-30">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-xl space-y-space-md">
+<!-- Pricing Header -->
+<div class="flex items-baseline justify-between">
+<div>
+<span class="font-headline-md text-headline-md text-primary font-bold">no 20 €</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant"> / 60 min</span>
+</div>
+<span class="bg-secondary-container/50 text-secondary text-[11px] font-semibold tracking-wide uppercase px-2.5 py-1 rounded-full">
+              Pirmā nodarbība 30 min bez maksas
+            </span>
+</div>
+<!-- Format Selector: Klātienē / Tiešsaistē -->
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm font-semibold text-primary block">Mācību formāts</label>
+<div class="grid grid-cols-2 p-1 bg-surface-container rounded-full text-center text-label-md font-label-md">
+<button class="py-1.5 rounded-full bg-primary text-on-primary font-semibold transition-all" id="format-online">Tiešsaistē</button>
+<button class="py-1.5 rounded-full text-on-surface-variant hover:text-primary transition-all" id="format-inperson">Klātienē (Rīga)</button>
+</div>
+</div>
+<!-- Duration Selector: 45 / 60 / 90 min -->
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm font-semibold text-primary block">Nodarbības ilgums</label>
+<div class="grid grid-cols-3 gap-space-xs text-center font-label-md text-label-md">
+<button class="py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-medium transition-all">45 min</button>
+<button class="py-2 rounded-lg bg-primary text-on-primary font-semibold shadow-sm transition-all">60 min</button>
+<button class="py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-medium transition-all">90 min</button>
+</div>
+</div>
+<!-- Mini Date / Slot Picker -->
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm font-semibold text-primary block">Izvēlēties tuvāko pieejamo laiku</label>
+<div class="relative">
+<select class="w-full h-11 px-space-md rounded-lg bg-surface-container-low text-primary font-body-sm text-body-sm focus:outline-none appearance-none cursor-pointer">
+<option value="1">Trešdiena, 12. marts — 15:00 (Tiešsaistē)</option>
+<option value="2">Ceturtdiena, 13. marts — 14:00 (Tiešsaistē)</option>
+<option value="3">Ceturtdiena, 13. marts — 17:00 (Tiešsaistē)</option>
+<option value="4">Piektdiena, 14. marts — 13:00 (Tiešsaistē)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-on-surface-variant pointer-events-none text-base">expand_more</span>
+</div>
+</div>
+<!-- CTA Buttons -->
+<div class="space-y-space-xs pt-space-xs">
+<button class="w-full h-12 rounded-full bg-on-tertiary-container hover:brightness-95 text-on-tertiary font-title-sm text-title-sm font-semibold transition-all shadow-md flex items-center justify-center gap-space-xs">
+<span class="material-symbols-outlined text-lg">event_available</span>
+<span>Rezervēt nodarbību</span>
+</button>
+<button class="w-full h-11 rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-title-sm text-title-sm font-semibold transition-colors flex items-center justify-center gap-space-xs">
+<span class="material-symbols-outlined text-base">chat</span>
+<span>Rakstīt ziņu</span>
+</button>
+</div>
+<!-- Reassurance copy & trust triggers -->
+<div class="space-y-space-xs pt-space-sm text-center">
+<div class="flex items-center justify-center gap-1 font-body-sm text-body-sm text-secondary font-medium">
+<span class="material-symbols-outlined text-base">verified_user</span>
+<span>Maksā tikai pēc nodarbības apstiprināšanas</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              100% naudas atgriešanas garantija, ja pirmā iepazīšanās sesija neapmierina.
+            </p>
+</div>
+<div class="pt-space-xs text-center">
+<a class="font-label-sm text-label-sm text-outline hover:text-error transition-colors inline-flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-xs">flag</span>
+<span>Ziņot par sludinājumu</span>
+</a>
+</div>
+</div>
+</aside>
+</div>
+</section>
+<!-- Similar Tutors Row -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-7xl mx-auto px-margin space-y-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold tracking-wider">Alternatīvas</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-serif">Līdzīgi matemātikas un fizikas skolotāji</h2>
+</div>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-1" href="#">
+          Skatīt visus 42 skolotājus
+          <span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Tutor Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="space-y-space-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-16 h-16 rounded-full overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Profile portrait photo of Artūrs Kalniņš, a 28-year-old male tutor in blue linen shirt smiling confidently, academic library background, professional natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDAG2Jv_Reyubcxe_te2Oig7IWaGuP1PxS-XsqBe0nw_JgyjRc001-YK54kPVBLH1mZIolj7WA9XC0tXeDoTo-05-EsaI3n5LIBhPXbtNblQjdLFA_LqBmWkEUX7ZYuI4NC20QMfPQd9je3j0T0XpAUOkDWXwpwQNDfp6Npgpv7o8YzkRrLcKIQQ0l2Id4HOfJZPcrpaMfduqqnMb8DxxFOdL9KOeRMI8LvUG5GLw"/>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1">
+<h3 class="font-title-sm text-title-sm text-primary font-semibold truncate">Artūrs Kalniņš</h3>
+<span class="material-symbols-outlined text-secondary text-sm">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Matemātika, Programmēšana</p>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-amber-600 mt-0.5">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold">4,95</span>
+<span class="text-on-surface-variant">(42)</span>
+</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              RTU Datorzinātņu doktors. Palīdzu sagatavoties augstākajai matemātikai un CE padziļinātajam līmenim.
+            </p>
+<div class="flex flex-wrap gap-1">
+<span class="text-xs bg-surface-container px-2 py-0.5 rounded text-on-surface">Tiešsaistē</span>
+<span class="text-xs bg-surface-container px-2 py-0.5 rounded text-on-surface">Vidusskola</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-sm border-t-0 bg-surface-container-low/40 -mx-space-md -mb-space-md p-space-md rounded-b-xl">
+<div>
+<span class="font-title-sm text-title-sm text-primary font-bold">22 €</span>
+<span class="text-xs text-on-surface-variant"> / 60 min</span>
+</div>
+<a class="px-space-md py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm hover:brightness-110 transition-all" href="#">
+              Apskatīt profilu
+            </a>
+</div>
+</div>
+<!-- Tutor Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="space-y-space-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-16 h-16 rounded-full overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Headshot of Dace Ozoliņa, a 45-year-old experienced female physics teacher wearing glasses, warm open smile, sunlit classroom blackboard background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsZQ6f7kT38G5qgTErcJyL4Krzc2ygqik1Kk-kGE5zMboXkfpbv5LUpCByzWnC23e0isB_9yMHqi0KfjimUiSwN-Qy2ZUC-UbUML2oRIhsDREMff5V68FiA9xP4sa-kF0lZ6GOKpzHLrhz8O3jJ1YC2c5RhOqBj6RF7NolgIiW8HKP-zXaizesD18n4bi1RmmTSBq0lCgADLcLMQzPk5UnigF6RjCZBBtu9K4k0pk"/>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1">
+<h3 class="font-title-sm text-title-sm text-primary font-semibold truncate">Dace Ozoliņa</h3>
+<span class="material-symbols-outlined text-secondary text-sm">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Fizika, Ķīmija</p>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-amber-600 mt-0.5">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold">4,88</span>
+<span class="text-on-surface-variant">(61)</span>
+</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Pieredze skolā 18 gadi. Vienkāršā valodā par sarežģītām fizikālām parādībām un laboratorijas darbiem.
+            </p>
+<div class="flex flex-wrap gap-1">
+<span class="text-xs bg-surface-container px-2 py-0.5 rounded text-on-surface">Pārdaugava</span>
+<span class="text-xs bg-surface-container px-2 py-0.5 rounded text-on-surface">Tiešsaistē</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-sm border-t-0 bg-surface-container-low/40 -mx-space-md -mb-space-md p-space-md rounded-b-xl">
+<div>
+<span class="font-title-sm text-title-sm text-primary font-bold">19 €</span>
+<span class="text-xs text-on-surface-variant"> / 60 min</span>
+</div>
+<a class="px-space-md py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm hover:brightness-110 transition-all" href="#">
+              Apskatīt profilu
+            </a>
+</div>
+</div>
+<!-- Tutor Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="space-y-space-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-16 h-16 rounded-full overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Portrait photo of Jānis Siliņš, young energetic male teacher with tablet and stylus in modern university co-working space, bright clean aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa9OZQzCLcmDxEF2MDisOSq-vR0E17FKzW384KYqca2DVrWx6v50dbKERVAzUrUcFJ_uuSbV7yhCymL97ILNMo2Tnb47BRQddMoWtQlN8zMo6t2WR9iuqx5SDsDUcsiIvtRyc_Bp-RSQvkrJ6dNScn5LNGrBWT91rov6ZPqLr5pbRhSMPODEYy_4IPwW_SIpBPKOTYv-SkVoy27AJdz8JoiNNUqOP2na5pxzfI8lM"/>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1">
+<h3 class="font-title-sm text-title-sm text-primary font-semibold truncate">Jānis Siliņš</h3>
+<span class="material-symbols-outlined text-secondary text-sm">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Matemātika (5.–9. kl.)</p>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-amber-600 mt-0.5">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold">4,91</span>
+<span class="text-on-surface-variant">(19)</span>
+</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Jauns pedagogs ar mūsdienīgu pieeju. Palīdzu iemīlēt matemātiku bērniem, kuriem zudusi motivācija.
+            </p>
+<div class="flex flex-wrap gap-1">
+<span class="text-xs bg-surface-container px-2 py-0.5 rounded text-on-surface">Tiešsaistē</span>
+<span class="text-xs bg-surface-container px-2 py-0.5 rounded text-on-surface">Pamatskola</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-sm border-t-0 bg-surface-container-low/40 -mx-space-md -mb-space-md p-space-md rounded-b-xl">
+<div>
+<span class="font-title-sm text-title-sm text-primary font-bold">18 €</span>
+<span class="text-xs text-on-surface-variant"> / 60 min</span>
+</div>
+<a class="px-space-md py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm hover:brightness-110 transition-all" href="#">
+              Apskatīt profilu
+            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript Enhancements -->
+<script>
+    (function() {
+      // Toggle Format button active states
+      const onlineBtn = document.getElementById('format-online');
+      const inpersonBtn = document.getElementById('format-inperson');
+
+      if (onlineBtn && inpersonBtn) {
+        onlineBtn.addEventListener('click', function() {
+          onlineBtn.className = 'py-1.5 rounded-full bg-primary text-on-primary font-semibold transition-all';
+          inpersonBtn.className = 'py-1.5 rounded-full text-on-surface-variant hover:text-primary transition-all';
+        });
+
+        inpersonBtn.addEventListener('click', function() {
+          inpersonBtn.className = 'py-1.5 rounded-full bg-primary text-on-primary font-semibold transition-all';
+          onlineBtn.className = 'py-1.5 rounded-full text-on-surface-variant hover:text-primary transition-all';
+        });
+      }
+
+      // Bookmark / Favorite interaction feedback
+      const saveBtn = document.getElementById('btn-save');
+      if (saveBtn) {
+        saveBtn.addEventListener('click', function() {
+          const icon = saveBtn.querySelector('.material-symbols-outlined');
+          const text = saveBtn.querySelector('span:last-child');
+          if (icon.innerText === 'bookmark_border') {
+            icon.innerText = 'bookmark';
+            icon.style.fontVariationSettings = "'FILL' 1";
+            text.innerText = 'Saglabāts';
+            saveBtn.classList.add('bg-secondary-container/40', 'text-secondary');
+          } else {
+            icon.innerText = 'bookmark_border';
+            icon.style.fontVariationSettings = "'FILL' 0";
+            text.innerText = 'Saglabāt izlasē';
+            saveBtn.classList.remove('bg-secondary-container/40', 'text-secondary');
+          }
+        });
+      }
+
+      // Quick share trigger
+      const shareBtn = document.getElementById('btn-share');
+      if (shareBtn) {
+        shareBtn.addEventListener('click', function() {
+          if (navigator.share) {
+            navigator.share({
+              title: 'Laura Bērziņa — Matemātikas skolotāja',
+              url: window.location.href
+            }).catch(() => {});
+          } else {
+            navigator.clipboard.writeText(window.location.href);
+            const originalText = shareBtn.querySelector('span:last-child').innerText;
+            shareBtn.querySelector('span:last-child').innerText = 'Nokopēts!';
+            setTimeout(() => {
+              shareBtn.querySelector('span:last-child').innerText = originalText;
+            }, 2000);
+          }
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-primary-container text-on-primary"><div class="max-w-7xl mx-auto px-margin pt-space-xl pb-space-lg"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl pb-space-xl border-b border-primary"><div class="lg:col-span-1 space-y-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-md text-headline-md text-on-primary tracking-tight">Mācītava</span></div><p class="font-body-md text-body-md text-on-primary-container leading-relaxed">Zināšanas tuvāk par tevi.</p><div class="pt-space-xs"><span class="font-label-sm text-label-sm text-on-primary-container tracking-wider uppercase">Valoda</span><div class="flex items-center gap-space-xs mt-space-xs font-label-sm text-label-sm"><a class="text-on-primary font-semibold hover:underline" href="#">LV</a><span class="text-on-primary-container">/</span><a class="text-on-primary-container hover:text-on-primary transition-colors" href="#">EN</a><span class="text-on-primary-container">/</span><a class="text-on-primary-container hover:text-on-primary transition-colors" href="#">RU</a></div></div></div><div class="space-y-space-sm"><h3 class="font-title-sm text-title-sm text-on-primary">Skolēniem</h3><ul class="space-y-space-xs font-body-sm text-body-sm text-on-primary-container"><li><a class="hover:text-on-primary transition-colors" data-path="meklet-skolotaju" href="#">Meklēt skolotāju</a></li><li><a class="hover:text-on-primary transition-colors" data-path="prieksmeti" href="#">Priekšmeti</a></li><li><a class="hover:text-on-primary transition-colors" data-path="skolenu-pieprasijumi" href="#">Publicēt pieprasījumu</a></li></ul></div><div class="space-y-space-sm"><h3 class="font-title-sm text-title-sm text-on-primary">Skolotājiem</h3><ul class="space-y-space-xs font-body-sm text-body-sm text-on-primary-container"><li><a class="hover:text-on-primary transition-colors" data-path="pievienot-sludinajumu" href="#">Pievienot sludinājumu</a></li><li><a class="hover:text-on-primary transition-colors" data-path="premium" href="#">Premium</a></li><li><a class="hover:text-on-primary transition-colors" data-path="padomi-skolotajiem" href="#">Padomi skolotājiem</a></li></ul></div><div class="space-y-space-sm"><h3 class="font-title-sm text-title-sm text-on-primary">Mācītava</h3><ul class="space-y-space-xs font-body-sm text-body-sm text-on-primary-container"><li><a class="hover:text-on-primary transition-colors" data-path="par-mums" href="#">Par mums</a></li><li><a class="hover:text-on-primary transition-colors" data-path="blogs" href="#">Blogs</a></li><li><a class="hover:text-on-primary transition-colors" data-path="kontakti" href="#">Kontakti</a></li><li><a class="hover:text-on-primary transition-colors" data-path="buj" href="#">BUJ</a></li></ul></div><div class="space-y-space-sm"><h3 class="font-title-sm text-title-sm text-on-primary">Juridiskā informācija</h3><ul class="space-y-space-xs font-body-sm text-body-sm text-on-primary-container"><li><a class="hover:text-on-primary transition-colors" data-path="lietosanas-noteikumi" href="#">Lietošanas noteikumi</a></li><li><a class="hover:text-on-primary transition-colors" data-path="privatuma-politika" href="#">Privātuma politika</a></li><li><a class="hover:text-on-primary transition-colors" data-path="sikdatnes" href="#">Sīkdatnes</a></li></ul></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md text-on-primary-container font-body-sm text-body-sm"><div>© 2026 Mācītava. Visas tiesības aizsargātas.</div><div class="flex items-center gap-space-md"><a aria-label="Sociālie tīkli 1" class="hover:text-on-primary transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">share</span></a><a aria-label="Sociālie tīkli 2" class="hover:text-on-primary transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">public</span></a><a aria-label="Sociālie tīkli 3" class="hover:text-on-primary transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">mail</span></a></div></div></div></footer></body></html>
